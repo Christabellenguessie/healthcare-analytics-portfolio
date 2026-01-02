@@ -1,4 +1,4 @@
-# healthcare-analytics-portfolio
+# Healthcare-analytics-portfolio
 Professional healthcare analytics portfolio - Power BI, Tableau, SQL, Python
 # Healthcare Analytics Portfolio
 
